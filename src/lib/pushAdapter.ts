@@ -70,16 +70,19 @@ export async function dispatchLocalNotification(
   if (typeof window === 'undefined' || !('Notification' in window)) return false;
   if (Notification.permission !== 'granted') return false;
 
+  const baseUrl = import.meta.env.BASE_URL || '/';
+  const iconUrl = `${baseUrl}pwa-192x192.png`;
+
   if ('serviceWorker' in navigator) {
     try {
       const reg = await navigator.serviceWorker.getRegistration();
       if (reg?.active && reg.showNotification) {
         await reg.showNotification(title, {
           body,
-          icon: '/pwa-192x192.png',
-          badge: '/pwa-192x192.png',
+          icon: iconUrl,
+          badge: iconUrl,
           tag,
-          data: { url: '/' },
+          data: { url: baseUrl },
         });
         return true;
       }
@@ -91,7 +94,7 @@ export async function dispatchLocalNotification(
   try {
     new Notification(title, {
       body,
-      icon: '/pwa-192x192.png',
+      icon: iconUrl,
       tag,
     });
     return true;

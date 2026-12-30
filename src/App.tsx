@@ -364,7 +364,7 @@ export default function App() {
       <aside className="hidden lg:flex lg:w-[248px] lg:flex-col lg:fixed lg:inset-y-0 lg:left-0 bg-[#080F1D]/95 border-r border-slate-800/80 z-30">
         <div className="h-16 px-6 flex items-center gap-2.5 border-b border-slate-800/70">
           <img
-            src="/icon.svg"
+            src={`${import.meta.env.BASE_URL}icon.svg`}
             alt="FOREX CLOCK logo"
             className="w-7 h-7 rounded-lg shrink-0"
           />
@@ -454,7 +454,7 @@ export default function App() {
         <header className="sticky top-0 z-20 h-[52px] lg:h-16 bg-[#070D17]/88 backdrop-blur-md border-b border-slate-800/70 px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
           <div className="flex items-center gap-2.5 min-w-0">
             <img
-              src="/icon.svg"
+              src={`${import.meta.env.BASE_URL}icon.svg`}
               alt=""
               aria-hidden="true"
               className="w-6 h-6 rounded-md shrink-0 lg:hidden"
