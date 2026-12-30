@@ -1,0 +1,6 @@
+{
+  "name": "FOREX CLOCK",
+  "description": "Mobile-first Forex market session clock, overlap timeline, and alarm Progressive Web App with automatic DST calculation and offline support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
